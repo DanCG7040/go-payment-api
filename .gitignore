@@ -1,0 +1,26 @@
+# Binaries
+*.exe
+go-payment-api
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Build
+/bin/
+/vendor/
+
+# Test
+*.test
+coverage.out
